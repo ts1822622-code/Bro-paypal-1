@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pago de broma</title>
+<style>
+  body{font-family:Arial,sans-serif;background:#f5f7fa;display:flex;align-items:center;justify-content:center;min-height:100vh;margin:0}
+  .card{background:white;padding:35px;border-radius:18px;box-shadow:0 8px 30px #0002;text-align:center;max-width:420px}
+  h1{color:#003087;margin-bottom:10px}
+  p{color:#444;font-size:18px}
+  button{background:#0070ba;color:white;border:0;padding:13px 22px;border-radius:8px;font-size:16px;cursor:pointer}
+  #joke{display:none;margin-top:22px;font-size:25px;font-weight:bold;color:#e63946}
+</style>
+</head>
+<body>
+<div class="card">
+  <h1>💳 Pago pendiente</h1>
+  <p>Haz clic para ver el estado del pago.</p>
+  <button onclick="document.getElementById('joke').style.display='block'">Ver pago</button>
+  <div id="joke">😂 ¡ES BROMA! 😂<br><small>No se ingresó ni envió dinero.</small></div>
+</div>
+</body>
+</html>
